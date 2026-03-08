@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Environments
+venv/
+env/
+.env
+
+# Large Model files (Optional: keep them if under 100MB)
+# If your .h5 or .keras files are >100MB, GitHub will reject them without LFS
